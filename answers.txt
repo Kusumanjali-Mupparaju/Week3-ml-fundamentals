@@ -1,0 +1,64 @@
+Part 5 Answers
+
+1. What is the slope?
+
+The slope is represented by the coefficients (model.coef_) in Linear Regression. It shows how much the predicted marks change when a feature increases by one unit while keeping other features constant.
+
+2. What is the intercept?
+
+The intercept is the starting value of the prediction when all feature values are zero. It is represented by model.intercept_.
+
+3. What do they mean?
+
+The coefficients indicate the influence of Study Hours, Attendance, and Assignments on student marks. A higher coefficient means that feature has a stronger impact on the predicted marks. The intercept acts as the baseline value from which predictions start.
+
+
+
+Part 7 Answer
+
+Which student had the highest prediction error?
+
+The student with Actual Marks = 35 had the highest prediction error. The model predicted 31.243984 marks, resulting in a difference of 3.756016 marks. This was the highest error among all predictions in the test dataset.
+
+
+
+Part 8 – Model Evaluation
+
+1. What is MAE?
+
+Mean Absolute Error (MAE) is a metric used to measure the average difference between actual values and predicted values. It tells us how far the predictions are from the real values on average. A smaller MAE indicates that the model is making more accurate predictions. In this project, MAE helps us understand how close the predicted marks are to the actual marks of students.
+
+2. What is R² Score?
+
+R² Score, also known as the coefficient of determination, measures how well the model explains the variation in the target variable. Its value usually ranges from 0 to 1. A value closer to 1 indicates that the model fits the data very well and makes accurate predictions. A lower value means the model is not explaining the data effectively.
+
+3. Is your model performing well?
+
+Yes, the model is performing well if the MAE value is low and the R² Score is close to 1. A low MAE means prediction errors are small, and a high R² Score means the model explains most of the variation in student marks. Based on these evaluation metrics, we can determine whether the model is reliable for making predictions.
+
+
+
+Part 10 — Student Research Activity
+1. What is Machine Learning?
+
+Machine Learning is a branch of Artificial Intelligence (AI) that enables computers to learn from data and make decisions or predictions without being explicitly programmed for every task. Instead of following fixed instructions, a machine learning model learns patterns from examples. For example, if we provide data about students' study hours and marks, the model can learn the relationship between them and predict marks for new students. Machine Learning is useful because it can handle large amounts of data and improve its performance over time as more data becomes available. There are different types of machine learning, such as supervised learning, unsupervised learning, and reinforcement learning. In this assignment, we used supervised learning because we had input data (features) and known output values (marks). Machine Learning is widely used in modern technology to solve real-world problems and make accurate predictions based on data.
+
+2. What is Linear Regression?
+
+Linear Regression is one of the simplest and most commonly used machine learning algorithms. It is used to predict a continuous numerical value based on one or more input variables. The main goal of Linear Regression is to find a relationship between the input features and the target variable. It does this by drawing the best-fit line through the data points. In our assignment, we used Study Hours, Attendance, and Assignments as features and Marks as the target variable. The model learns how these features affect marks and then predicts marks for new students. Linear Regression works well when there is a roughly linear relationship between the input variables and the output. It is easy to understand and interpret, which makes it a good choice for beginners. It is commonly used in fields such as education, business, finance, and sales forecasting to make predictions based on historical data.
+
+3. What are Features?
+
+Features are the input variables or independent variables that are used by a machine learning model to make predictions. They provide information that helps the model learn patterns from the data. In our student performance dataset, the features are Study_Hours, Attendance, and Assignments. These values are used by the model to predict the marks of a student. Features play a very important role because the quality and relevance of features directly affect the accuracy of the model. If useful features are selected, the model can make better predictions. If irrelevant features are used, the model's performance may decrease. Feature selection is therefore an important step in the machine learning workflow. Features can be numerical, categorical, or even text-based depending on the dataset. In simple words, features are the information given to the model so that it can learn and make predictions.
+
+4. What are Labels?
+
+Labels are the output values or target variables that a machine learning model is trained to predict. In supervised learning, the model learns the relationship between features and labels using existing data. In our assignment, the label is Marks because it is the value we want the model to predict. During training, the model studies the features and corresponding labels to understand how they are connected. Once training is completed, the model can predict labels for new data. Labels are important because they provide the correct answers that guide the learning process. Without labels, the model would not know what it should predict. Labels can be numerical values, categories, or classes depending on the type of machine learning problem. In simple terms, labels are the expected outputs that help the model learn and make future predictions accurately.
+
+5. What is the Difference Between Training Data and Testing Data?
+
+Training data and testing data are two important parts of a machine learning dataset. Training data is the portion of data used to teach the machine learning model. The model learns patterns, relationships, and trends from this data. Testing data, on the other hand, is used to evaluate how well the model performs on unseen data. It helps us measure the accuracy and reliability of the model. In our assignment, we used an 80% training and 20% testing split. This means the model learned from 80% of the data and was evaluated using the remaining 20%. Separating the data helps prevent overfitting, where a model memorizes the training data instead of learning general patterns. A good machine learning model should perform well on both training and testing data. Therefore, the train-test split is an important step in building and evaluating machine learning models.
+
+6. Where is Machine Learning Used in Real Life?
+
+Machine Learning is used in many real-life applications across different industries. In education, it can predict student performance and recommend personalized learning resources. In healthcare, machine learning helps doctors diagnose diseases and analyze medical images. In finance, it is used for fraud detection, risk assessment, and stock market analysis. Online shopping websites use machine learning to recommend products based on user preferences and purchase history. Social media platforms use it to show relevant content and advertisements. Navigation applications use machine learning to predict traffic and suggest the fastest routes. Voice assistants such as Siri and Google Assistant also use machine learning to understand and respond to user commands. Email services use machine learning to detect spam messages. These examples show that machine learning is an important technology that improves efficiency, accuracy, and decision-making in many aspects of daily life.

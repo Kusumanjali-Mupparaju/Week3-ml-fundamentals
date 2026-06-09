@@ -1,0 +1,57 @@
+MACHINE LEARNING WORKFLOW
+
+1. Data Collection
+
+Data collection is the first step in machine learning.
+In this project, we collected student performance data.
+The dataset contains Study Hours, Attendance, Assignments, and Marks.
+The quality of collected data directly affects model performance.
+
+2. Data Cleaning
+
+Data cleaning involves checking for errors and missing values.
+It ensures that the dataset is accurate and consistent.
+Clean data helps the machine learning model learn better patterns.
+In our dataset, the data was already clean and ready for use.
+
+3. Feature Selection
+
+Feature selection means choosing the input variables for the model.
+The selected features are Study_Hours, Attendance, and Assignments.
+These features are used to predict student marks.
+Choosing relevant features improves model accuracy.
+
+4. Train-Test Split
+
+The dataset is divided into training and testing data.
+Training data is used to teach the model.
+Testing data is used to evaluate the model's performance.
+In this project, 80% data is used for training and 20% for testing.
+
+5. Model Training
+
+Model training is the process of teaching the algorithm using training data.
+We used the Linear Regression algorithm.
+The model learns relationships between features and marks.
+After training, the model can make predictions on new data.
+
+6. Testing
+
+Testing is performed using unseen data.
+The testing dataset helps measure model performance.
+Predictions are generated using the trained model.
+The predicted values are compared with actual values.
+
+7. Evaluation
+
+Evaluation measures how well the model performs.
+Metrics such as Mean Absolute Error (MAE) and R² Score are used.
+A low MAE indicates fewer prediction errors.
+A high R² Score indicates a better fit of the model.
+
+8. Prediction
+
+Prediction is the final step in machine learning.
+The trained model predicts marks for new students.
+Predictions are based on Study Hours, Attendance, and Assignments.
+This helps estimate student performance before actual results are available.
